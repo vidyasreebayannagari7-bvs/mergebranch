@@ -9,15 +9,8 @@ public class Main {
         System.out.println("addition" + (a + b));
         System.out.println("subtraction" + (a - b));
         System.out.println("multiplication" + (a * b));
-        if(b!= 0)
-        {
         System.out.println("division" + (a / b));
         System.out.println("modulus" + (a % b));
-        }
-        else
-        {
-            System.out.println("division by zero is not allowed");
-        }
         sc.close();
     }
 }
